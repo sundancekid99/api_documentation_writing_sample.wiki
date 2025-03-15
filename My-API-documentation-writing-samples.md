@@ -1,4 +1,4 @@
-This is the technical writing portfolio of Adeline Poumaroux.
+This is the technical writing portfolio of Adeline Poumaroux. My portfolio is always a work in progress as I continue to hone my skills.
 
 # Stripe API documentation samples
 
@@ -30,3 +30,29 @@ As a developer using the Stripe API, you can:
 * ...
 ### Balance
 To retrieve the balance available on a Stripe account, you need to call `{{baseUrl}}/v1/balance` using the method `GET`.
+
+Responses will return standard codes.
+
+Responde code `200: OK`
+`{
+    "object": "balance",
+    "available": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ],
+    "livemode": false,
+    "pending": [
+        {
+            "amount": 0,
+            "currency": "eur",
+            "source_types": {
+                "card": 0
+            }
+        }
+    ]
+}`
