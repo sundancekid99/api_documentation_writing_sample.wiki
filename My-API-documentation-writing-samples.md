@@ -20,7 +20,7 @@ give an example how it may look like.
 
 ## Requests and responses
 What are the requests you can use,
-what can you expect as a response
+what can you expect as a response: 200 OK, 400 Bad Request
 
 ## Functionality
 What you can do with the Stripe API
@@ -31,6 +31,7 @@ As a developer using the Stripe API, you can:
 ### Balance
 To retrieve the balance available on a Stripe account, you need to call `{{baseUrl}}/v1/balance` using the method `GET`.
 
+#### Responses
 Responses will return standard codes.
 
 Responde code `200: OK`
@@ -57,3 +58,8 @@ Responde code `200: OK`
         }
     ]
 }`
+
+
+#### Parameters
+
+`parameter1` - this is when you should use it; type; optional/mandatory; do we have prefixed values; example
