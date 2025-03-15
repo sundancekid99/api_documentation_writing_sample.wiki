@@ -29,8 +29,4 @@ As a developer using the Stripe API, you can:
 * Check the balance on a credit card
 * ...
 ### Balance
-You can use the balance request to retrieve the balance available on a Stripe account.
-This request uses the GET operation only.
-The endpoint for this operation is: 
-
-`{{baseUrl}}/v1/balance`
+To retrieve the balance available on a Stripe account, you need to call `{{baseUrl}}/v1/balance` using the method `GET`.
