@@ -34,6 +34,7 @@ To retrieve the balance available on a Stripe account, you need to call `{{baseU
 Responses will return standard codes.
 
 Responde code `200: OK`
+
 `{
     "object": "balance",
     "available": [
