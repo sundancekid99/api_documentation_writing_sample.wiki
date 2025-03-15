@@ -10,6 +10,10 @@ To connect to the Stripe API:
 * Sign in or create an account on stripe.com to get full access.
 
 ## Authenticate to the Stripe API
+To obtain your API key:
+1. From your Stripe dashboard, go to [Developers > API keys](https://dashboard.stripe.com/apikeys).
+2. In the Standard keys section, click the Secret key token to copy it.
+3. Save your API key somewhere safe, where only you can access it.
 go there, do that, obtain API key
 types of authentication supported: bearer token, ...
 give an example how it may look like.
@@ -24,3 +28,9 @@ What you can do with the Stripe API
 As a developer using the Stripe API, you can:
 * Check the balance on a credit card
 * ...
+### Balance
+You can use the balance request to retrieve the balance available on a Stripe account.
+This request uses the GET operation only.
+The endpoint for this operation is: 
+
+`**{{baseUrl}}/v1/balance**`
