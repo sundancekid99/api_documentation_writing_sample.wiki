@@ -33,4 +33,4 @@ You can use the balance request to retrieve the balance available on a Stripe ac
 This request uses the GET operation only.
 The endpoint for this operation is: 
 
-`**{{baseUrl}}/v1/balance**`
+`{{baseUrl}}/v1/balance`
